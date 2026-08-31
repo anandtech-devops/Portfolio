@@ -17,7 +17,7 @@ A responsive personal portfolio built with plain HTML, CSS and JavaScript.
 5. Select `main` and `/root`.
 6. Save.
 7. Your site will be available at:
-   `https://anandtech-devops.github.io/portfolio/`
+   `https://anandtech-devops.github.io/Portfolio/`
 
 ## Before publishing
 
